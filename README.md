@@ -1,28 +1,28 @@
 <h1 align="center">Olá, mundo! 👋 Me chamo Maicon</h1>
-<h3 align="center">Engenheiro de Software | Integrações de sistemas complexos, arquitetura limpa e IA aplicada à engenharia</h3>
+<h3 align="center">Engenheiro de Software | Sistemas financeiros e integrações críticas · Clean Architecture · IA aplicada à engenharia</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=5C2D91&center=true&vCenter=true&width=650&lines=APIs+e+integra%C3%A7%C3%B5es+de+sistemas+cr%C3%ADticos;Clean+Architecture+%2B+testes+automatizados;Polivalente%3A+.NET%2C+TypeScript%2C+NestJS%2C+Angular%2FReact;IA+aplicada+ao+fluxo+de+engenharia" alt="Typing SVG" />
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=MaiconRB&label=Visualizações%20do%20perfil&color=5C2D91&style=flat" alt="Contador de visitas"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=5C2D91&center=true&vCenter=true&width=700&lines=Recebíveis+de+cartões%2C+CIP+e+Sistema+de+Pagamentos+Brasileiro;Integrações+distribuídas+para+500%2B+empresas;Clean+Architecture+%2B+testes+automatizados;.NET+%C2%B7+TypeScript+%C2%B7+NestJS+%C2%B7+Angular+%C2%B7+React;IA+aplicada+ao+fluxo+de+engenharia" alt="Typing SVG" />
 </p>
 
 ---
 
 ### 🚀 Sobre mim
 
-Engenheiro de Software com quase 5 anos construindo e sustentando soluções para um dos problemas mais críticos do mercado corporativo: **integração entre sistemas heterogêneos** (APIs REST, ERPs, sistemas legados). Já recebi chamado de N2/N3 com sistema parado em produção e precisei diagnosticar e resolver sob pressão — isso me tornou um engenheiro mais analítico, orientado a causa raiz e confortável com ambiguidade.
+Engenheiro de Software com **6 anos** construindo e sustentando sistemas onde erro custa caro.
 
-No dia a dia aplico **Clean Architecture**, separo responsabilidades entre camadas (Controller/Service/Repository), cubro regras de negócio com **testes automatizados (xUnit/Moq)** e documento contratos com **Swagger**, sempre com entregas versionadas em **Git** e pipelines de CI.
+Comecei a carreira no **mercado financeiro**, desenvolvendo um produto de **recebíveis de cartões** usado por mais de **40 instituições financeiras**, integrado por troca de mensagens à **CIP**, dentro do **Sistema de Pagamentos Brasileiro**. Participei da construção e da implantação de uma nova API para adequar o produto à regulamentação do Banco Central sobre registro de recebíveis — incluindo salas de guerra em homologação, atuando como referência técnica. No mesmo produto, otimizei uma rotina crítica que caiu de **30 para 5 minutos** de execução.
 
-Minha base mais forte é o ecossistema **.NET**, mas não fico preso a uma stack: em projetos pessoais recentes saí da minha zona de conforto para construir com **TypeScript, NestJS, React e Angular**, replicando os mesmos princípios de arquitetura e testes — é assim que valido que sei generalizar engenharia de software além da linguagem do dia a dia.
+Hoje atuo em um ecossistema distribuído de cerca de **20 componentes de integração** — APIs, serviços, workers, rotinas batch e procedures SQL — que conectam ERPs ao ecossistema SAP em uma plataforma usada por **mais de 500 empresas e 6.000 usuários**. Já recebi chamado N2/N3 com sistema parado em produção e precisei diagnosticar e resolver sob pressão: isso me tornou um engenheiro mais analítico, orientado a causa raiz e confortável com ambiguidade.
+
+No dia a dia aplico **Clean Architecture**, separo responsabilidades entre camadas, cubro regras de negócio com **testes automatizados (xUnit/Moq)** e documento contratos com **Swagger**, sempre com entregas versionadas em **Git** e pipelines de CI.
+
+Minha base mais forte é o ecossistema **.NET**, mas não fico preso a uma stack: atualmente conduzo a migração de uma API de integração com CRM de **Node.js para NestJS**, e em projetos pessoais construo com **TypeScript, React e Angular**, replicando os mesmos princípios de arquitetura e testes — é assim que valido que sei generalizar engenharia de software além da linguagem do dia a dia.
 
 - 🎓 Concluindo a graduação em **Engenharia de Software**
 - 🧱 Curto abstrair domínio complexo em camadas testáveis e código que sobrevive ao próximo desenvolvedor
 - 🤖 Uso IA generativa como ferramenta de produtividade no fluxo de trabalho (não como substituto de entender o problema)
-- 💬 Procurando minha próxima posição como engenheiro de software — se você valoriza alguém que entende o negócio por trás do código e entrega com qualidade, vamos conversar!
+- 💬 Aberto a conversas sobre engenharia, sistemas distribuídos e fintech — se você valoriza alguém que entende o negócio por trás do código, vamos trocar uma ideia!
 
 ---
 
@@ -30,9 +30,9 @@ Minha base mais forte é o ecossistema **.NET**, mas não fico preso a uma stack
 
 | Projeto | Stack | O que mostra |
 |---|---|---|
-| [**gta-connect**](https://github.com/MaiconRB/gta-connect) | Angular · .NET 10 · SignalR · SQL Server | Rede social em tempo real, Clean Architecture, JWT, score calculado em SQL |
+| [**Rede social em tempo real**](https://github.com/MaiconRB/gta-connect) | .NET 10 · Angular · SignalR · SQL Server · Docker | Clean Architecture, JWT, mensagens e notificações em tempo real via WebSockets, score de compatibilidade calculado em SQL, **198 testes automatizados** (xUnit) + E2E com Playwright |
 | [**code-connect**](https://github.com/MaiconRB/Code-Connect) | NestJS · React · TypeScript · Tailwind | Monorepo full-stack com Atomic Design e testes (Vitest/Jest) |
-| [**clientes-api**](https://github.com/MaiconRB/Clientes.Api) | .NET 10 · EF Core · Docker · CI | API REST com Controller/Service/Repository, testes xUnit/Moq e pipeline no GitHub Actions |
+| [**clientes-api**](https://github.com/MaiconRB/Clientes.Api) | .NET 10 · EF Core · Docker · CI | API REST em camadas, testes xUnit/Moq e pipeline no GitHub Actions |
 | [**microservices-usuario-produto**](https://github.com/MaiconRB/SolucaoMicrosservicos) | .NET 8 · EF Core · SQL Server | Dois microsserviços independentes com Clean Architecture e comunicação via HTTP |
 | [**sistema-de-pedidos**](https://github.com/MaiconRB/Sistema-de-pedidos-) | Angular · ASP.NET Core MVC · SQLite | CRUD relacional full-stack (fornecedor/produto/pedido) |
 
@@ -53,20 +53,23 @@ Uso LLMs, geração de código e prompt engineering no fluxo diário de escrita,
   <img src="https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white"/>
   <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
   <img src="https://img.shields.io/badge/Entity_Framework_Core-5C2D91?style=for-the-badge&logo=nuget&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white"/>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
   <img src="https://img.shields.io/badge/xUnit-512BD4?style=for-the-badge&logo=nunit&logoColor=white"/>
   <img src="https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azure-devops&logoColor=white"/>
 </p>
 
-**Explorando em projetos pessoais**
+**Também em produção e em projetos pessoais**
 
 <p align="left">
   <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white"/>
   <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
   <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white"/>
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white"/>
 </p>
 
 **IA no fluxo de trabalho**
@@ -79,12 +82,11 @@ Uso LLMs, geração de código e prompt engineering no fluxo diário de escrita,
 
 ---
 
-### 📊 GitHub Stats
+### 📊 GitHub
 
 <p align="center">
-  <img src="https://img.shields.io/github/followers/MaiconRB?label=Seguidores&style=for-the-badge&color=5C2D91&logo=github"/>
-  <img src="https://img.shields.io/github/stars/MaiconRB?label=Stars&style=for-the-badge&color=5C2D91&logo=github"/>
-  <img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/MaiconRB&label=Repositórios&query=public_repos&style=for-the-badge&color=5C2D91&logo=github"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MaiconRB&show_icons=true&hide_title=true&hide=issues&count_private=true&theme=default&hide_border=true&title_color=5C2D91&icon_color=5C2D91" alt="Estatísticas do GitHub"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MaiconRB&layout=compact&langs_count=8&hide_border=true&title_color=5C2D91" alt="Linguagens mais usadas"/>
 </p>
 
 ---
