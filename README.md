@@ -1,10 +1,6 @@
 <h1 align="center">Olá, mundo! 👋 Me chamo Maicon</h1>
 <h3 align="center">Engenheiro de Software | Sistemas financeiros e integrações críticas · Clean Architecture · IA aplicada à engenharia</h3>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=5C2D91&center=true&vCenter=true&width=700&lines=Recebíveis+de+cartões%2C+CIP+e+Sistema+de+Pagamentos+Brasileiro;Integrações+distribuídas+para+500%2B+empresas;Clean+Architecture+%2B+testes+automatizados;.NET+%C2%B7+TypeScript+%C2%B7+NestJS+%C2%B7+Angular+%C2%B7+React;IA+aplicada+ao+fluxo+de+engenharia" alt="Typing SVG" />
-</p>
-
 ---
 
 ### 🚀 Sobre mim
@@ -84,9 +80,10 @@ Uso LLMs, geração de código e prompt engineering no fluxo diário de escrita,
 
 ### 📊 GitHub
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MaiconRB&show_icons=true&hide_title=true&hide=issues&count_private=true&theme=default&hide_border=true&title_color=5C2D91&icon_color=5C2D91" alt="Estatísticas do GitHub"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MaiconRB&layout=compact&langs_count=8&hide_border=true&title_color=5C2D91" alt="Linguagens mais usadas"/>
+<p align="left">
+  <img src="https://img.shields.io/badge/Foco-Back--end%20%7C%20Integra%C3%A7%C3%B5es%20%7C%20Arquitetura-5C2D91?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Setor-Financeiro%20%7C%20Pagamentos%20%7C%20ERP-5C2D91?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Experi%C3%AAncia-6%20anos-5C2D91?style=for-the-badge"/>
 </p>
 
 ---
