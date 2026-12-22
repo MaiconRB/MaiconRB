@@ -25,7 +25,7 @@ Engenheiro de Software com **6 anos de experiência** em .NET, APIs e integraç�
  
 #### [Rede social em tempo real](https://github.com/MaiconRB/gta-connect)
  
-Plataforma para comunidades de jogadores, com mensagens, notificações e presença em tempo real.
+Plataforma para comunidades de jogadores, com mensagens, notificações e presença em tempo real. **Em desenvolvimento ativo.**
  
 - **Arquitetura:** Clean Architecture em .NET 10, com ASP.NET Identity e JWT
 - **Tempo real:** SignalR sobre WebSockets, com autenticação por token no handshake
